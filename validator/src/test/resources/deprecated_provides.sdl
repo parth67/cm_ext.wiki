@@ -1,0 +1,13 @@
+{
+  "name" : "SERVICENAME",
+  "label" : "Label",
+  "description" : "The echo service",
+  "version" : 1,
+  "runAs" : {
+    "user" : "echoservice",
+    "group" : "echoservice"
+   },
+   "providesDfs": {
+     "fileSystemUri" : "hdfs://nntest1.invalid:8020"
+   }
+}
